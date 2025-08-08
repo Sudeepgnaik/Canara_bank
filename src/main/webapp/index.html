@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Canara Bank | Welcome</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Canara Bank – Your trusted partner in digital banking. Login or sign up to access secure banking services.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            z-index: 2;
+            position: relative;
+        }
+
+        .logo {
+            height: 60px;
+            vertical-align: middle;
+        }
+
+        .container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            background-color: #00264d;
+            color: white;
+            padding-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            align-items: center;
+            z-index: 2;
+            position: relative;
+        }
+
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        .sidebar a:hover {
+            background-color: #003366;
+        }
+
+        /* Content area with background slider */
+        .content {
+            flex: 1;
+            position: relative;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .slider {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 300%;
+            height: 100%;
+            display: flex;
+            animation: slideShow 15s infinite linear;
+            z-index: 0;
+        }
+
+        .slider img {
+            width: 100vw;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 1;
+        }
+
+        .content-inner {
+            z-index: 2;
+            padding: 40px;
+        }
+
+        .content-inner p {
+            font-size: 24px;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px black;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background-color: #004080;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #003060;
+        }
+
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            z-index: 2;
+            position: relative;
+        }
+
+        @keyframes slideShow {
+            0% { transform: translateX(0); }
+            33% { transform: translateX(-100vw); }
+            66% { transform: translateX(-200vw); }
+            100% { transform: translateX(0); }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                flex-direction: row;
+                width: 100%;
+                justify-content: space-around;
+                padding: 10px;
+            }
+
+            .sidebar a {
+                justify-content: center;
+                font-size: 16px;
+            }
+
+            .content-inner {
+                padding: 20px;
+            }
+
+            .btn {
+                padding: 12px 20px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+ 
+    <header>
+        <img src="https://www.equitybulls.com/equitybullsadmin/uploads/Canara%20Bank%20Limited%20Logo.jpg" class="logo" alt="Logo">
+        <h1>Welcome to Canara Bank</h1>
+    </header>
+
+    <!-- Sidebar + Content -->
+    <div class="container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <a href="#"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="#"><i class="fas fa-user"></i> My Profile</a>
+            <a href="#"><i class="fas fa-university"></i> Accounts</a>
+            <a href="#"><i class="fas fa-exchange-alt"></i> Transfer</a>
+            <a href="#"><i class="fas fa-history"></i> Transactions</a>
+            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+        </nav>
+
+       
+        <div class="content">
+            <div class="slider">
+                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1080&q=80" alt="Bank Image 1">
+                <img src="https://keenethics.com/wp-content/uploads/2023/03/image-2-1760x1641.png" alt="Bank Image 2">
+                <img src="https://www.investopedia.com/thmb/X8yWQhI0Vg3OqsANPIIU5zoaslI=/5894x3901/filters:no_upscale():max_bytes(150000):strip_icc()/loan-text-written-on-wooden-block-with-stacked-coins-955530262-08c17c0eb3634e6daf780bdd9ac1d194.jpg" alt="Bank Image 3">
+            </div>
+            <div class="overlay"></div>
+            <div class="content-inner">
+                <p>Your trusted partner in digital banking.</p>
+                <div class="buttons">
+                    <form action="login.html">
+                        <button class="btn">Login</button>
+                    </form>
+                    <form action="signup.html">
+                        <button class="btn">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Canara Bank. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

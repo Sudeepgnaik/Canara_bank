@@ -1,0 +1,169 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Banking Signup</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(to right, #dfe9f3, #ffffff);
+      background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); /* subtle texture */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      padding: 40px 30px;
+      border-radius: 18px;
+      box-shadow: 0 25px 45px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 420px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 30px;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-group label {
+      display: block;
+      color: #444;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 12px 42px 12px 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 15px;
+      background: rgba(255, 255, 255, 0.6);
+      transition: border 0.3s, background 0.3s;
+    }
+
+    .input-group input:focus {
+      border-color: #007bff;
+      background: #fff;
+      outline: none;
+    }
+
+    .input-group i {
+      position: absolute;
+      top: 38px;
+      right: 15px;
+      color: #888;
+      cursor: pointer;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #007bff, #0056b3);
+      color: white;
+      font-size: 17px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 4px 14px rgba(0, 123, 255, 0.4);
+      transition: 0.3s ease-in-out;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #0056b3, #004899);
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form class="container" action="signup" method="Post">
+    <h2>Create Account</h2>
+
+    <div class="input-group">
+      <label for="id">Customer ID</label>
+      <input type="number" id="id" name="id" required>
+      <i class="fas fa-id-card"></i>
+    </div>
+
+    <div class="input-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" autocomplete="name" required>
+      <i class="fas fa-user"></i>
+    </div>
+    <div class="input-group">
+      <label for="account">Account number</label>
+      <input type="number" id="account" name="account"  required>
+      <i class="fas fa-user"></i>
+    </div>
+   <div class="input-group">
+  <label for="dob">Date of Birth</label>
+  <input type="date" id="dob" name="dob" required>
+  <i class="fas fa-calendar-alt"></i>
+</div>
+
+
+    <div class="input-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+      <i class="fas fa-envelope"></i>
+    </div>
+
+    <div class="input-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+      <i class="fas fa-phone"></i>
+    </div>
+
+    <div class="input-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+      <i class="fas fa-eye" id="togglePassword"></i>
+    </div>
+
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <script>
+    const togglePassword = document.getElementById('togglePassword');
+    const password = document.getElementById('password');
+
+    togglePassword.addEventListener('click', () => {
+      const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+      password.setAttribute('type', type);
+      togglePassword.classList.toggle('fa-eye');
+      togglePassword.classList.toggle('fa-eye-slash');
+    });
+  </script>
+</body>
+</html>
+
+
